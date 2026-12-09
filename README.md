@@ -6,6 +6,8 @@
 
 **Your Minecraft Java server, on your PC. Drop in a modpack, press start, invite your friends.**
 
+[![Join the cvluis Village Discord](https://img.shields.io/badge/Discord-Join%20cvluis%20Village-3744B5?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/TbBAy78t2a)
+
 [![Release](https://img.shields.io/github/v/release/cvvluis/minecraft-host?style=flat-square&color=6fe38a&label=release)](https://github.com/cvvluis/minecraft-host/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-portable-15263b?style=flat-square&logo=windows)](https://github.com/cvvluis/minecraft-host/releases/latest)
 [![Python](https://img.shields.io/badge/Python-standard%20library%20only-15263b?style=flat-square&logo=python&logoColor=white)](app.py)
